@@ -1,3 +1,6 @@
+# bash скрпит для запуска python-скрипта для crontab
+
+
 #!/bin/bash
 
 # start="2025-04-21 16:10"
